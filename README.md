@@ -1,104 +1,81 @@
-# Task 01 - Writing Better Prompts ✍️
-🎯 Objective:
- Learn the basics of prompt engineering by experimenting with clarity, specificity, and tone.
- Take 3 vague or ineffective prompts and rewrite them into improved versions.
- Compare and analyze the outputs to understand how prompt design affects LLM behavior.
 
-1️⃣ Prompt 1: Space
+# 📝 Task 01 - Writing Better Prompts ✨
 
-❌ Vague Prompt:
+## 🎯 Objective
+Learn how clear and specific prompts help AI produce better and more relevant outputs.  
+This task demonstrates improving vague prompts into well-structured instructions for consistent results. 🚀
 
-“Tell me about space.” 🌌
+---
 
-✅ Improved Prompt:
+## 💡 Examples
 
-“Explain the solar system to a 10-year-old in 5 simple bullet points, highlighting the planets, the sun, and interesting facts.” 🪐🌞
+### Example 1
 
-🔍 Analysis:
+- ❌ **Vague Prompt:**  
+  `"Give me a health tip."`
 
-✨ Clarity: Topic is specific (solar system)
+- ✅ **Improved Prompt:**  
+  `"Provide 3 easy daily health tips for office workers, in bullet points, focusing on posture, diet, and exercise."`
 
-📏 Specificity: Limits to 5 bullet points
+- 📊 **Output Comparison:**  
+  - **Vague Prompt:**  
+    > "Drink water and exercise."  
+  - **Improved Prompt:**  
+    > "1. Take a 5-minute break every hour to stretch and maintain good posture.  
+    > 2. Keep a bottle of water on your desk to stay hydrated throughout the day.  
+    > 3. Include fruits and nuts in your snacks instead of sugary items."
 
-👶 Tone: Child-friendly
+---
 
-✅ Effect: Output is concise, simple, and easy to understand
+### Example 2
 
-2️⃣ Prompt 2: Coding Tips
+- ❌ **Vague Prompt:**  
+  `"Make a recipe."`
 
-❌ Vague Prompt:
+- ✅ **Improved Prompt:**  
+  `"Write a simple 4-step recipe for a quick vegetable sandwich that beginners can make at home."`
 
-“Give me some tips for coding.” 💻
+- 📊 **Output Comparison:**  
+  - **Vague Prompt:**  
+    > "Make a sandwich with veggies."  
+  - **Improved Prompt:**  
+    > "1. Slice tomatoes, cucumber, and lettuce.  
+    > 2. Spread butter or mayonnaise on two slices of bread.  
+    > 3. Layer the vegetables on one slice of bread and cover with the other slice.  
+    > 4. Cut the sandwich in half and serve immediately."
 
-✅ Improved Prompt:
+---
 
-“Provide 7 practical coding tips for a beginner learning Python, including advice on debugging, writing clean code, and practicing regularly.” 🐍💡
+### Example 3
 
-🔍 Analysis:
+- ❌ **Vague Prompt:**  
+  `"Explain technology."`
 
-🧩 Clarity: Focuses on Python coding
+- ✅ **Improved Prompt:**  
+  `"Explain cloud computing in 3 simple points for beginners with no technical background."`
 
-7️⃣ Specificity: Exactly 7 tips
+- 📊 **Output Comparison:**  
+  - **Vague Prompt:**  
+    > "Cloud computing is storing and accessing data over the internet."  
+  - **Improved Prompt:**  
+    > "1. Cloud computing lets you store files and use apps on the internet instead of your computer.  
+    > 2. You can access your data from any device, anywhere, anytime.  
+    > 3. Services like Google Drive and Dropbox use cloud computing to make life easier."
 
-👨‍💻 Tone: Beginner-friendly and actionable
+---
 
-✅ Effect: Output is structured, practical, and relevant
+## 🛠️ Analysis
 
-3️⃣ Prompt 3: Story Writing
+- **Clarity:** Clear prompts produce organized and relevant responses.  
+- **Specificity:** Adding context like audience or steps improves usability.  
+- **Tone & Format:** Specifying tone or output style ensures the AI’s response matches expectations.
 
-❌ Vague Prompt:
+---
 
-“Write a story.” 📖
+## 📝 Conclusion
 
-✅ Improved Prompt:
+Refining prompts is key to guiding AI for meaningful outputs. Well-crafted prompts save time and generate consistent, high-quality results.
 
-“Write a short 200-word fantasy story for teenagers about a young wizard who discovers a hidden magical world, including a plot twist and a moral lesson.” 🧙‍♂️✨
+---
 
-🔍 Analysis:
-
-🌟 Clarity: Specifies genre (fantasy) and audience (teenagers)
-
-📚 Specificity: Word limit + plot + moral lesson included
-
-😎 Tone: Engaging and creative
-
-✅ Effect: Output is structured, engaging, and audience-appropriate
-
-4️⃣ Prompt 4: Healthy Eating
-
-❌ Vague Prompt:
-
-“Tell me about healthy food.” 🥗
-
-✅ Improved Prompt:
-
-“List 5 simple healthy eating tips for college students, including examples of easy-to-prepare meals and snacks.” 🍎🥑
-
-🔍 Analysis:
-
-🧾 Clarity: Focuses on practical tips
-
-5️⃣ Specificity: Limits number of tips
-
-🎓 Tone: Suitable for college students
-
-✅ Effect: Output is concise, actionable, and audience-specific
-5️⃣ Prompt 5: Time Management
-
-❌ Vague Prompt:
-
-“Give advice on managing time.” ⏳
-
-✅ Improved Prompt:
-
-“Provide 7 practical time management tips for university students, including techniques to prioritize tasks, avoid distractions, and create effective study schedules.” 📝⌛
-
-🔍 Analysis:
-
-🧩 Clarity: Focuses on students’ needs
-
-7️⃣ Specificity: Specifies number of tips
-
-👨‍🎓 Tone: Practical and educational
-
-✅ Effect: Output is structured and easy to implement
+Replace the example prompts and outputs with your own as needed for your submission.
